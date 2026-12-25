@@ -1,73 +1,60 @@
-# Welcome to your Lovable project
+# Assessment Orchestrator – Intent-Based Coding Assessment Generator
 
-## Project info
+**A web-based application that converts natural-language hiring requirements into structured coding assessments.**
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+ 🚀 Live Demo
 
-## How can I edit this code?
+[Click here to try Assessment Orchestrator](https://intent-assessment.onrender.com)
 
-There are several ways of editing your application.
+ 📌 About the Project
 
-**Use Lovable**
+Assessment Orchestrator is a web application designed to simplify the process of creating technical coding assessments.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Users can enter hiring requirements in natural language, such as the required job role, technical skills, experience level, and assessment constraints.
 
-Changes made via Lovable will be committed automatically to this repo.
+The application analyzes the input using rule-based intent parsing and generates an assessment using a predefined question bank.
 
-**Use your preferred IDE**
+ ✨ Features
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- **Natural Language Input:** Enter hiring requirements in plain English.
+- **Intent Parsing:** Extracts technical skills, job roles, and seniority levels using keyword-based rules.
+- **Question Selection:** Selects questions based on identified skills and difficulty.
+- **Difficulty Distribution:** Organizes questions into Easy, Medium, and Hard levels.
+- **Assessment Configuration:** Handles assessment duration and other configuration settings.
+- **Validation:** Checks assessment settings, skill coverage, and difficulty balance.
+- **Interactive Interface:** Displays parsed intent, generated questions, and assessment settings.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+ 🛠️ Tech Stack
 
-Follow these steps:
+| Technology | Purpose |
+|---|---|
+| React | Building reusable UI components |
+| TypeScript | Type safety and structured development |
+| Vite | Development server and production build |
+| Tailwind CSS | UI styling |
+| shadcn/ui and Radix UI | UI components |
+| Lucide React | Icons |
+| Vitest | Testing |
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+⚙️ How It Works
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+1. User enters a hiring requirement.
+2. The intent parser identifies relevant skills, role, and seniority.
+3. The question selector searches the predefined question bank.
+4. Questions are selected according to skill and difficulty.
+5. The assessment generator prepares the assessment configuration.
+6. Validation checks the generated assessment.
 
-# Step 3: Install the necessary dependencies.
-npm i
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+ 🔍 Current Implementation
 
-**Edit a file directly in GitHub**
+The current prototype uses rule-based intent parsing and a predefined question bank. It does not currently rely on an external AI API or a backend database.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+ 🎯 Project Objective
 
-**Use GitHub Codespaces**
+To simplify technical assessment creation by converting hiring requirements into structured assessments through intent extraction, question selection, and validation.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
 
-## What technologies are used for this project?
+---
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+*Built as a learning project exploring frontend development, TypeScript, rule-based intent processing, and assessment generation.*
